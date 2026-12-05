@@ -12,7 +12,7 @@
 
 **Research Areas**
 
-![Federated Learning](https://img.shields.io/badge/Federated_Learning-294563?style=flat-square)
+![Federated Learning](https://img.shields.io/badge/Federated_Learning-DCEAF5?style=flat-square)
 ![Healthcare AI Governance](https://img.shields.io/badge/Healthcare_AI_Governance-294563?style=flat-square)
 ![European Health Data Space](https://img.shields.io/badge/European_Health_Data_Space-294563?style=flat-square)
 ![Health Information Systems](https://img.shields.io/badge/Health_Information_Systems-294563?style=flat-square)
