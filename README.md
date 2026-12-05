@@ -4,11 +4,14 @@
 
 # Fabio Liberti
 
-**Research Fellow** — Information Systems Department  
-[Ospedale Pediatrico Bambino Gesù](https://www.ospedalebambinogesu.it/), Rome, Italy
 
 **Ph.D.** in Big Data & Artificial Intelligence  
 [Università Mercatorum](https://www.unimercatorum.it/), Rome
+
+
+**Research Fellow** — Information Systems Department  
+[Ospedale Pediatrico Bambino Gesù](https://www.ospedalebambinogesu.it/), Rome, Italy
+
 
 **Visiting Researcher** — [Blekinge Institute of Technology](https://www.bth.se/), Karlskrona, Sweden
 
