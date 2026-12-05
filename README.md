@@ -7,7 +7,7 @@
 **Research Fellow** — Information Systems Department  
 [Ospedale Pediatrico Bambino Gesù](https://www.ospedalebambinogesu.it/), Rome, Italy
 
-**Ph.D. Candidate** in Big Data & Artificial Intelligence  
+**Ph.D.** in Big Data & Artificial Intelligence  
 [Università Mercatorum](https://www.unimercatorum.it/), Rome
 
 **Visiting Researcher** — [Blekinge Institute of Technology](https://www.bth.se/), Karlskrona, Sweden
