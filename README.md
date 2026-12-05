@@ -10,6 +10,16 @@
 
 **Research Areas:** Federated Learning; Healthcare AI Governance; European Health Data Space; Health Information Systems
 
+**Research Areas**
+
+<p>
+  <span style="display:inline-block; background-color:#e8eef5; color:#294563; padding:5px 12px; border-radius:5px; margin:3px;">Federated Learning</span>
+  <span style="display:inline-block; background-color:#e8eef5; color:#294563; padding:5px 12px; border-radius:5px; margin:3px;">Healthcare AI Governance</span>
+  <span style="display:inline-block; background-color:#e8eef5; color:#294563; padding:5px 12px; border-radius:5px; margin:3px;">European Health Data Space</span>
+  <span style="display:inline-block; background-color:#e8eef5; color:#294563; padding:5px 12px; border-radius:5px; margin:3px;">Health Information Systems</span>
+</p>
+
+
 **Former Research Fellow** — Information Systems Department  
 [Ospedale Pediatrico Bambino Gesù](https://www.ospedalebambinogesu.it/), Rome, Italy
 
