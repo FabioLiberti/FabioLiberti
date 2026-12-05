@@ -12,10 +12,10 @@
 
 **Research Areas**
 
-![Federated Learning](https://img.shields.io/badge/Federated_Learning-DCEAF5?style=flat-square&labelColor=DCEAF5)
-![Healthcare AI Governance](https://img.shields.io/badge/Healthcare_AI_Governance-C5E7E3?style=flat-square&labelColor=C5E7E3)
-![European Health Data Space](https://img.shields.io/badge/European_Health_Data_Space-E2DDF3?style=flat-square&labelColor=E2DDF3)
-![Health Information Systems](https://img.shields.io/badge/Health_Information_Systems-E8EAED?style=flat-square&labelColor=E8EAED)
+![Federated Learning](https://img.shields.io/badge/Federated_Learning-DCEAF5?style=for-the-badge&labelColor=DCEAF5)
+![Healthcare AI Governance](https://img.shields.io/badge/Healthcare_AI_Governance-C5E7E3?style=for-the-badge&labelColor=C5E7E3)
+![European Health Data Space](https://img.shields.io/badge/European_Health_Data_Space-E2DDF3?style=for-the-badge&labelColor=E2DDF3)
+![Health Information Systems](https://img.shields.io/badge/Health_Information_Systems-E8EAED?style=for-the-badge&labelColor=E8EAED)
 
 
 **Former Research Fellow** — Information Systems Department  
