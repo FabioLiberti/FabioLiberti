@@ -8,12 +8,13 @@
 **Ph.D.** in Big Data & Artificial Intelligence  
 [Università Mercatorum](https://www.unimercatorum.it/), Rome
 
+**Research Areas:** Federated Learning; Healthcare AI Governance; European Health Data Space; Health Information Systems
 
-**Research Fellow** — Information Systems Department  
+**Former Research Fellow** — Information Systems Department  
 [Ospedale Pediatrico Bambino Gesù](https://www.ospedalebambinogesu.it/), Rome, Italy
 
 
-**Visiting Researcher** — [Blekinge Institute of Technology](https://www.bth.se/), Karlskrona, Sweden
+**Former Visiting Researcher** — [Blekinge Institute of Technology](https://www.bth.se/), Karlskrona, Sweden
 
 [![Website](https://img.shields.io/badge/Web-fabioliberti.com-blue)](https://www.fabioliberti.com/)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--3019--5411-A6CE39)](https://orcid.org/0000-0003-3019-5411)
